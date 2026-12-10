@@ -74,6 +74,14 @@ When you're unsure whether a prompt is aimed right, run [`@sharpen`](../../.agen
 
 The agent says what a top professional would do that you didn't ask for, the rawest material they would start from, the methods and tools they would use, and what other than you or the agent would show the result is right. Then it rewrites your prompt to ask for exactly that, deeper but not bigger. The rewrite asks the agent to prototype any choice an experiment can settle and to recommend an option from what it observed, and it leaves product and preference choices to you. It doesn't do the task. Read the rewrite, then send it, for example with `@poteto-mode`.
 
+When you can describe a problem but don't know what to call it, give [`@reframe`](../../.agents/skills/reframe/SKILL.md) your description and any relevant files:
+
+```text
+@reframe the settings page saves some fields right away and others only on submit, and people lose edits.
+```
+
+If several problems fit, the agent gives you a sign that distinguishes each one. It ranks 8 to 12 terms by how much each would change what you build, checks sources that use them, and shows where analogies from neighboring fields break down. It then rewrites your description so you can send it as a request or refine it with `@sharpen`.
+
 ## Follow up short
 
 When the conversation already carries the context, the prompt shrinks to almost nothing. All of these are enough:

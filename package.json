@@ -1,6 +1,6 @@
 {
   "name": "opencode-pstack",
-  "version": "0.15.46",
+  "version": "0.15.51",
   "type": "module",
   "license": "MIT",
   "exports": "./index.js",
