@@ -15,7 +15,7 @@ async function readMarkdown(path) {
 }
 
 export default Plugin.define({
-  id: 'opencode-pstack',
+  id: 'pstack',
   async setup(ctx) {
     const skills = []
     for (const entry of await readdir(skillsRoot, { withFileTypes: true })) {

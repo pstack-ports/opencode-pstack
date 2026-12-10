@@ -42,6 +42,7 @@ async function loadProject(name, agents) {
     const plugin = get(project, '/api/plugin').find(plugin => plugin.source.path === packagePath)
     if (plugin) {
       assert.equal(plugin.state.status, 'active', JSON.stringify(plugin.state))
+      assert.equal(plugin.id, 'pstack')
       return project
     }
     await delay(100)
