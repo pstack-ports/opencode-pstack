@@ -49,6 +49,12 @@ It reads recent commits, reverts, review comments, and comments that explain wor
 
 Run it with no argument and it finds the classes from history on its own. `@reflect` and `@correct` split the work. `@reflect` improves skills from one session. `@correct` changes the repo so a mistake class can't come back. Pair it with `@architect` when the fix is a new boundary. [Run many projects in parallel](./07-overnight.md#run-many-projects-in-parallel) has a prompt that does both across a whole repo.
 
+## Prune agent instructions with `@no-prose`
+
+Run [`@no-prose`](../../.agents/skills/no-prose/SKILL.md) on a repository or directory to audit its instructions, skills, and architecture notes. It removes claims that restate code and turns enforceable rules into checks. It keeps operational and policy rules until a working check enforces them.
+
+For a larger audit, the [Eval playbook](../../.agents/skills/poteto-mode/playbooks/eval.md) compares agents on the same tasks with full instructions, domain instructions, and minimal root instructions. You can see which files the agents opened and whether their results met the threshold for keeping the text.
+
 ## Author a focused skill
 
 When you already know the workflow you want to capture:
@@ -87,7 +93,7 @@ When a skill keeps missing and you know what it should do, change and test it in
 
 Asking for the eval up front keeps the edit honest. A fix written from one bad session tends to overfit that session, and over many edits the skill drifts. The eval catches the drift before it ships.
 
-The [Eval playbook](../../.agents/skills/poteto-mode/playbooks/eval.md) is built around one failure mode, the observer effect. An agent that knows it's being evaluated behaves differently. So candidate agents get an organic-looking task in sanitized directories, never the words "eval" or "candidate", and never each other's existence. One judge scores all outputs under neutral labels, and chain-following gets graded from which files each candidate actually read, not from what it claims.
+The [Eval playbook](../../.agents/skills/poteto-mode/playbooks/eval.md) pairs the changed skill with an unchanged control on the same task and model. Candidates receive ordinary requests in isolated directories. Set the grading checks and decision threshold before the run. Use automated checks first. When judgment matters, a judge scores outputs under neutral labels and swaps the order for pairwise comparisons. Session history shows which files each candidate opened.
 
 Read every output yourself before accepting the verdict. If you disagree with the judge, suspect the rubric before you suspect your judgment.
 

@@ -2,7 +2,7 @@
 
 ## Source baseline
 
-The port tracks Lauren Tan's [pstack 0.15.46](https://github.com/cursor/plugins/tree/7a583913eb1b8d1a0ee76753d1a2cf072e7b54f9/pstack) at commit `7a583913eb1b8d1a0ee76753d1a2cf072e7b54f9`. From the [team kit at the same revision](https://github.com/cursor/plugins/tree/7a583913eb1b8d1a0ee76753d1a2cf072e7b54f9/cursor-team-kit/skills), import only Eric Zakariasson's `deslop`, `control-cli`, and `control-ui`. Keep the [license](LICENSE), assets, and executable bits with the source.
+The port tracks Lauren Tan's [pstack 0.15.51](https://github.com/cursor/plugins/tree/d618077ddf2fa8e8f35e0616b18c8692677a4efb/pstack) at commit `d618077ddf2fa8e8f35e0616b18c8692677a4efb`. From the [team kit at the same revision](https://github.com/cursor/plugins/tree/d618077ddf2fa8e8f35e0616b18c8692677a4efb/cursor-team-kit/skills), import only Eric Zakariasson's `deslop`, `control-cli`, and `control-ui`. Keep the [license](LICENSE), assets, and executable bits with the source.
 
 ## What belongs where
 
